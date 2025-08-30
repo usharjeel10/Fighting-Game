@@ -1,0 +1,1380 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &6833014233855589170
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 100016, guid: 23ba755a1d8b45b4d944beca8bba186d, type: 3}
+      propertyPath: m_Name
+      value: Fighter_09_Mesh
+      objectReference: {fileID: 0}
+    - target: {fileID: 400016, guid: 23ba755a1d8b45b4d944beca8bba186d, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400016, guid: 23ba755a1d8b45b4d944beca8bba186d, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400016, guid: 23ba755a1d8b45b4d944beca8bba186d, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400016, guid: 23ba755a1d8b45b4d944beca8bba186d, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 400016, guid: 23ba755a1d8b45b4d944beca8bba186d, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400016, guid: 23ba755a1d8b45b4d944beca8bba186d, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400016, guid: 23ba755a1d8b45b4d944beca8bba186d, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400016, guid: 23ba755a1d8b45b4d944beca8bba186d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 400016, guid: 23ba755a1d8b45b4d944beca8bba186d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 180
+      objectReference: {fileID: 0}
+    - target: {fileID: 400016, guid: 23ba755a1d8b45b4d944beca8bba186d, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9500000, guid: 23ba755a1d8b45b4d944beca8bba186d, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 9100000, guid: 85eca58503f1043499d28ef6a3683ace, type: 2}
+    - target: {fileID: 13700000, guid: 23ba755a1d8b45b4d944beca8bba186d, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 70c30c3604e1d224d83aa2ae3a9c36ba, type: 2}
+    - target: {fileID: 13700002, guid: 23ba755a1d8b45b4d944beca8bba186d, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 70c30c3604e1d224d83aa2ae3a9c36ba, type: 2}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 100016, guid: 23ba755a1d8b45b4d944beca8bba186d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3596393923217347100}
+  m_SourcePrefab: {fileID: 100100000, guid: 23ba755a1d8b45b4d944beca8bba186d, type: 3}
+--- !u!4 &6833014233855189402 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400040, guid: 23ba755a1d8b45b4d944beca8bba186d, type: 3}
+  m_PrefabInstance: {fileID: 6833014233855589170}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &6833014233855189408 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400018, guid: 23ba755a1d8b45b4d944beca8bba186d, type: 3}
+  m_PrefabInstance: {fileID: 6833014233855589170}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &6833014233855189412 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400022, guid: 23ba755a1d8b45b4d944beca8bba186d, type: 3}
+  m_PrefabInstance: {fileID: 6833014233855589170}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &6833014233855189414 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400020, guid: 23ba755a1d8b45b4d944beca8bba186d, type: 3}
+  m_PrefabInstance: {fileID: 6833014233855589170}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &6833014233855189416 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400026, guid: 23ba755a1d8b45b4d944beca8bba186d, type: 3}
+  m_PrefabInstance: {fileID: 6833014233855589170}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &6833014233855189418 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400024, guid: 23ba755a1d8b45b4d944beca8bba186d, type: 3}
+  m_PrefabInstance: {fileID: 6833014233855589170}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &6833014233855189428 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400006, guid: 23ba755a1d8b45b4d944beca8bba186d, type: 3}
+  m_PrefabInstance: {fileID: 6833014233855589170}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &6833014233855189430 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400004, guid: 23ba755a1d8b45b4d944beca8bba186d, type: 3}
+  m_PrefabInstance: {fileID: 6833014233855589170}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &6833014233855189440 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400114, guid: 23ba755a1d8b45b4d944beca8bba186d, type: 3}
+  m_PrefabInstance: {fileID: 6833014233855589170}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &6833014233855189442 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400112, guid: 23ba755a1d8b45b4d944beca8bba186d, type: 3}
+  m_PrefabInstance: {fileID: 6833014233855589170}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &6833014233855189456 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400098, guid: 23ba755a1d8b45b4d944beca8bba186d, type: 3}
+  m_PrefabInstance: {fileID: 6833014233855589170}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &6833014233855189458 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400096, guid: 23ba755a1d8b45b4d944beca8bba186d, type: 3}
+  m_PrefabInstance: {fileID: 6833014233855589170}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &6833014233855189484 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400094, guid: 23ba755a1d8b45b4d944beca8bba186d, type: 3}
+  m_PrefabInstance: {fileID: 6833014233855589170}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &6833014233855189486 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 400092, guid: 23ba755a1d8b45b4d944beca8bba186d, type: 3}
+  m_PrefabInstance: {fileID: 6833014233855589170}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &6833014233855688066 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 100016, guid: 23ba755a1d8b45b4d944beca8bba186d, type: 3}
+  m_PrefabInstance: {fileID: 6833014233855589170}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &3596393923217347100
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6833014233855688066}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1185236196, guid: 290947d1480294243a72173919bf47d1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  isHit: 0
+  hitBoxes:
+  - position: {fileID: 6833014233855189416}
+    hitState: 0
+    hide: 0
+    defaultVisibility: 1
+    bodyPart: 1
+    mappedPosition:
+      x:
+        _serializedValue: 0
+      y:
+        _serializedValue: 0
+      z:
+        _serializedValue: 0
+    localPosition:
+      x:
+        _serializedValue: 0
+      y:
+        _serializedValue: 0
+      z:
+        _serializedValue: 0
+    shape: 0
+    collisionType: 0
+    type: 0
+    _rect:
+      _x:
+        _serializedValue: 0
+      _y:
+        _serializedValue: 0
+      topRight:
+        x:
+          _serializedValue: 8589934592
+        y:
+          _serializedValue: 0
+        z:
+          _serializedValue: 0
+      topLeft:
+        x:
+          _serializedValue: 0
+        y:
+          _serializedValue: 0
+        z:
+          _serializedValue: 0
+      bottomRight:
+        x:
+          _serializedValue: 8589934592
+        y:
+          _serializedValue: 8589934592
+        z:
+          _serializedValue: 0
+      bottomLeft:
+        x:
+          _serializedValue: 0
+        y:
+          _serializedValue: 8589934592
+        z:
+          _serializedValue: 0
+      width:
+        _serializedValue: 8589934592
+      height:
+        _serializedValue: 8589934592
+      xMax:
+        _serializedValue: 8589934592
+      yMax:
+        _serializedValue: 8589934592
+    _radius:
+      _serializedValue: 2542620672
+    _offSet:
+      x:
+        _serializedValue: 0
+      y:
+        _serializedValue: 1288490240
+      z:
+        _serializedValue: 0
+    invertOnRightSide: 1
+  - position: {fileID: 6833014233855189486}
+    hitState: 0
+    hide: 0
+    defaultVisibility: 1
+    bodyPart: 2
+    mappedPosition:
+      x:
+        _serializedValue: 0
+      y:
+        _serializedValue: 0
+      z:
+        _serializedValue: 0
+    localPosition:
+      x:
+        _serializedValue: 0
+      y:
+        _serializedValue: 0
+      z:
+        _serializedValue: 0
+    shape: 1
+    collisionType: 0
+    type: 0
+    _rect:
+      _x:
+        _serializedValue: -3650722304
+      _y:
+        _serializedValue: 0
+      topRight:
+        x:
+          _serializedValue: 3736621568
+        y:
+          _serializedValue: 0
+        z:
+          _serializedValue: 0
+      topLeft:
+        x:
+          _serializedValue: -3650722304
+        y:
+          _serializedValue: 0
+        z:
+          _serializedValue: 0
+      bottomRight:
+        x:
+          _serializedValue: 3736621568
+        y:
+          _serializedValue: 5153960960
+        z:
+          _serializedValue: 0
+      bottomLeft:
+        x:
+          _serializedValue: -3650722304
+        y:
+          _serializedValue: 5153960960
+        z:
+          _serializedValue: 0
+      width:
+        _serializedValue: 7387343872
+      height:
+        _serializedValue: 5153960960
+      xMax:
+        _serializedValue: 3736621568
+      yMax:
+        _serializedValue: 5153960960
+    _radius:
+      _serializedValue: 2147483648
+    _offSet:
+      x:
+        _serializedValue: 0
+      y:
+        _serializedValue: 0
+      z:
+        _serializedValue: 0
+    invertOnRightSide: 1
+  - position: {fileID: 6833014233855189484}
+    hitState: 0
+    hide: 0
+    defaultVisibility: 1
+    bodyPart: 3
+    mappedPosition:
+      x:
+        _serializedValue: 0
+      y:
+        _serializedValue: 0
+      z:
+        _serializedValue: 0
+    localPosition:
+      x:
+        _serializedValue: 0
+      y:
+        _serializedValue: 0
+      z:
+        _serializedValue: 0
+    shape: 1
+    collisionType: 0
+    type: 0
+    _rect:
+      _x:
+        _serializedValue: -4037269248
+      _y:
+        _serializedValue: -10307921920
+      topRight:
+        x:
+          _serializedValue: 4209067776
+        y:
+          _serializedValue: -10307921920
+        z:
+          _serializedValue: 0
+      topLeft:
+        x:
+          _serializedValue: -4037269248
+        y:
+          _serializedValue: -10307921920
+        z:
+          _serializedValue: 0
+      bottomRight:
+        x:
+          _serializedValue: 4209067776
+        y:
+          _serializedValue: -2491081216
+        z:
+          _serializedValue: 0
+      bottomLeft:
+        x:
+          _serializedValue: -4037269248
+        y:
+          _serializedValue: -2491081216
+        z:
+          _serializedValue: 0
+      width:
+        _serializedValue: 8246337024
+      height:
+        _serializedValue: 7816840704
+      xMax:
+        _serializedValue: 4209067776
+      yMax:
+        _serializedValue: -2491081216
+    _radius:
+      _serializedValue: 2147483648
+    _offSet:
+      x:
+        _serializedValue: 0
+      y:
+        _serializedValue: 0
+      z:
+        _serializedValue: 0
+    invertOnRightSide: 1
+  - position: {fileID: 6833014233855189442}
+    hitState: 0
+    hide: 0
+    defaultVisibility: 1
+    bodyPart: 4
+    mappedPosition:
+      x:
+        _serializedValue: 0
+      y:
+        _serializedValue: 0
+      z:
+        _serializedValue: 0
+    localPosition:
+      x:
+        _serializedValue: 0
+      y:
+        _serializedValue: 0
+      z:
+        _serializedValue: 0
+    shape: 0
+    collisionType: 1
+    type: 0
+    _rect:
+      _x:
+        _serializedValue: 0
+      _y:
+        _serializedValue: 0
+      topRight:
+        x:
+          _serializedValue: 8589934592
+        y:
+          _serializedValue: 0
+        z:
+          _serializedValue: 0
+      topLeft:
+        x:
+          _serializedValue: 0
+        y:
+          _serializedValue: 0
+        z:
+          _serializedValue: 0
+      bottomRight:
+        x:
+          _serializedValue: 8589934592
+        y:
+          _serializedValue: 8589934592
+        z:
+          _serializedValue: 0
+      bottomLeft:
+        x:
+          _serializedValue: 0
+        y:
+          _serializedValue: 8589934592
+        z:
+          _serializedValue: 0
+      width:
+        _serializedValue: 8589934592
+      height:
+        _serializedValue: 8589934592
+      xMax:
+        _serializedValue: 8589934592
+      yMax:
+        _serializedValue: 8589934592
+    _radius:
+      _serializedValue: 2147483648
+    _offSet:
+      x:
+        _serializedValue: 2963527424
+      y:
+        _serializedValue: -687194752
+      z:
+        _serializedValue: 0
+    invertOnRightSide: 1
+  - position: {fileID: 6833014233855189440}
+    hitState: 0
+    hide: 0
+    defaultVisibility: 1
+    bodyPart: 5
+    mappedPosition:
+      x:
+        _serializedValue: 0
+      y:
+        _serializedValue: 0
+      z:
+        _serializedValue: 0
+    localPosition:
+      x:
+        _serializedValue: 0
+      y:
+        _serializedValue: 0
+      z:
+        _serializedValue: 0
+    shape: 0
+    collisionType: 1
+    type: 0
+    _rect:
+      _x:
+        _serializedValue: 0
+      _y:
+        _serializedValue: 0
+      topRight:
+        x:
+          _serializedValue: 8589934592
+        y:
+          _serializedValue: 0
+        z:
+          _serializedValue: 0
+      topLeft:
+        x:
+          _serializedValue: 0
+        y:
+          _serializedValue: 0
+        z:
+          _serializedValue: 0
+      bottomRight:
+        x:
+          _serializedValue: 8589934592
+        y:
+          _serializedValue: 8589934592
+        z:
+          _serializedValue: 0
+      bottomLeft:
+        x:
+          _serializedValue: 0
+        y:
+          _serializedValue: 8589934592
+        z:
+          _serializedValue: 0
+      width:
+        _serializedValue: 8589934592
+      height:
+        _serializedValue: 8589934592
+      xMax:
+        _serializedValue: 8589934592
+      yMax:
+        _serializedValue: 8589934592
+    _radius:
+      _serializedValue: 2147483648
+    _offSet:
+      x:
+        _serializedValue: -2877628160
+      y:
+        _serializedValue: -687194752
+      z:
+        _serializedValue: 0
+    invertOnRightSide: 1
+  - position: {fileID: 6833014233855189402}
+    hitState: 0
+    hide: 0
+    defaultVisibility: 1
+    bodyPart: 6
+    mappedPosition:
+      x:
+        _serializedValue: 0
+      y:
+        _serializedValue: 0
+      z:
+        _serializedValue: 0
+    localPosition:
+      x:
+        _serializedValue: 0
+      y:
+        _serializedValue: 0
+      z:
+        _serializedValue: 0
+    shape: 0
+    collisionType: 1
+    type: 0
+    _rect:
+      _x:
+        _serializedValue: 0
+      _y:
+        _serializedValue: 0
+      topRight:
+        x:
+          _serializedValue: 8589934592
+        y:
+          _serializedValue: 0
+        z:
+          _serializedValue: 0
+      topLeft:
+        x:
+          _serializedValue: 0
+        y:
+          _serializedValue: 0
+        z:
+          _serializedValue: 0
+      bottomRight:
+        x:
+          _serializedValue: 8589934592
+        y:
+          _serializedValue: 8589934592
+        z:
+          _serializedValue: 0
+      bottomLeft:
+        x:
+          _serializedValue: 0
+        y:
+          _serializedValue: 8589934592
+        z:
+          _serializedValue: 0
+      width:
+        _serializedValue: 8589934592
+      height:
+        _serializedValue: 8589934592
+      xMax:
+        _serializedValue: 8589934592
+      yMax:
+        _serializedValue: 8589934592
+    _radius:
+      _serializedValue: 1803886208
+    _offSet:
+      x:
+        _serializedValue: 3006477056
+      y:
+        _serializedValue: 0
+      z:
+        _serializedValue: 0
+    invertOnRightSide: 1
+  - position: {fileID: 6833014233855189418}
+    hitState: 0
+    hide: 0
+    defaultVisibility: 1
+    bodyPart: 9
+    mappedPosition:
+      x:
+        _serializedValue: 0
+      y:
+        _serializedValue: 0
+      z:
+        _serializedValue: 0
+    localPosition:
+      x:
+        _serializedValue: 0
+      y:
+        _serializedValue: 0
+      z:
+        _serializedValue: 0
+    shape: 0
+    collisionType: 1
+    type: 0
+    _rect:
+      _x:
+        _serializedValue: 0
+      _y:
+        _serializedValue: 0
+      topRight:
+        x:
+          _serializedValue: 8589934592
+        y:
+          _serializedValue: 0
+        z:
+          _serializedValue: 0
+      topLeft:
+        x:
+          _serializedValue: 0
+        y:
+          _serializedValue: 0
+        z:
+          _serializedValue: 0
+      bottomRight:
+        x:
+          _serializedValue: 8589934592
+        y:
+          _serializedValue: 8589934592
+        z:
+          _serializedValue: 0
+      bottomLeft:
+        x:
+          _serializedValue: 0
+        y:
+          _serializedValue: 8589934592
+        z:
+          _serializedValue: 0
+      width:
+        _serializedValue: 8589934592
+      height:
+        _serializedValue: 8589934592
+      xMax:
+        _serializedValue: 8589934592
+      yMax:
+        _serializedValue: 8589934592
+    _radius:
+      _serializedValue: 1937030272
+    _offSet:
+      x:
+        _serializedValue: 2018634624
+      y:
+        _serializedValue: 0
+      z:
+        _serializedValue: 0
+    invertOnRightSide: 1
+  - position: {fileID: 6833014233855189412}
+    hitState: 0
+    hide: 0
+    defaultVisibility: 1
+    bodyPart: 8
+    mappedPosition:
+      x:
+        _serializedValue: 0
+      y:
+        _serializedValue: 0
+      z:
+        _serializedValue: 0
+    localPosition:
+      x:
+        _serializedValue: 0
+      y:
+        _serializedValue: 0
+      z:
+        _serializedValue: 0
+    shape: 0
+    collisionType: 2
+    type: 0
+    _rect:
+      _x:
+        _serializedValue: 0
+      _y:
+        _serializedValue: 0
+      topRight:
+        x:
+          _serializedValue: 8589934592
+        y:
+          _serializedValue: 0
+        z:
+          _serializedValue: 0
+      topLeft:
+        x:
+          _serializedValue: 0
+        y:
+          _serializedValue: 0
+        z:
+          _serializedValue: 0
+      bottomRight:
+        x:
+          _serializedValue: 8589934592
+        y:
+          _serializedValue: 8589934592
+        z:
+          _serializedValue: 0
+      bottomLeft:
+        x:
+          _serializedValue: 0
+        y:
+          _serializedValue: 8589934592
+        z:
+          _serializedValue: 0
+      width:
+        _serializedValue: 8589934592
+      height:
+        _serializedValue: 8589934592
+      xMax:
+        _serializedValue: 8589934592
+      yMax:
+        _serializedValue: 8589934592
+    _radius:
+      _serializedValue: 1537598336
+    _offSet:
+      x:
+        _serializedValue: 1589137920
+      y:
+        _serializedValue: -773094144
+      z:
+        _serializedValue: 0
+    invertOnRightSide: 1
+  - position: {fileID: 6833014233855189418}
+    hitState: 0
+    hide: 0
+    defaultVisibility: 1
+    bodyPart: 9
+    mappedPosition:
+      x:
+        _serializedValue: 0
+      y:
+        _serializedValue: 0
+      z:
+        _serializedValue: 0
+    localPosition:
+      x:
+        _serializedValue: 0
+      y:
+        _serializedValue: 0
+      z:
+        _serializedValue: 0
+    shape: 0
+    collisionType: 2
+    type: 0
+    _rect:
+      _x:
+        _serializedValue: 0
+      _y:
+        _serializedValue: 0
+      topRight:
+        x:
+          _serializedValue: 8589934592
+        y:
+          _serializedValue: 0
+        z:
+          _serializedValue: 0
+      topLeft:
+        x:
+          _serializedValue: 0
+        y:
+          _serializedValue: 0
+        z:
+          _serializedValue: 0
+      bottomRight:
+        x:
+          _serializedValue: 8589934592
+        y:
+          _serializedValue: 8589934592
+        z:
+          _serializedValue: 0
+      bottomLeft:
+        x:
+          _serializedValue: 0
+        y:
+          _serializedValue: 8589934592
+        z:
+          _serializedValue: 0
+      width:
+        _serializedValue: 8589934592
+      height:
+        _serializedValue: 8589934592
+      xMax:
+        _serializedValue: 8589934592
+      yMax:
+        _serializedValue: 8589934592
+    _radius:
+      _serializedValue: 1486058624
+    _offSet:
+      x:
+        _serializedValue: -1717986944
+      y:
+        _serializedValue: -730144448
+      z:
+        _serializedValue: 0
+    invertOnRightSide: 1
+  - position: {fileID: 6833014233855189458}
+    hitState: 0
+    hide: 0
+    defaultVisibility: 1
+    bodyPart: 10
+    mappedPosition:
+      x:
+        _serializedValue: 0
+      y:
+        _serializedValue: 0
+      z:
+        _serializedValue: 0
+    localPosition:
+      x:
+        _serializedValue: 0
+      y:
+        _serializedValue: 0
+      z:
+        _serializedValue: 0
+    shape: 1
+    collisionType: 1
+    type: 0
+    _rect:
+      _x:
+        _serializedValue: -1288490240
+      _y:
+        _serializedValue: -8031588864
+      topRight:
+        x:
+          _serializedValue: 2705829376
+        y:
+          _serializedValue: -8031588864
+        z:
+          _serializedValue: 0
+      topLeft:
+        x:
+          _serializedValue: -1288490240
+        y:
+          _serializedValue: -8031588864
+        z:
+          _serializedValue: 0
+      bottomRight:
+        x:
+          _serializedValue: 2705829376
+        y:
+          _serializedValue: -2491081216
+        z:
+          _serializedValue: 0
+      bottomLeft:
+        x:
+          _serializedValue: -1288490240
+        y:
+          _serializedValue: -2491081216
+        z:
+          _serializedValue: 0
+      width:
+        _serializedValue: 3994319616
+      height:
+        _serializedValue: 5540507648
+      xMax:
+        _serializedValue: 2705829376
+      yMax:
+        _serializedValue: -2491081216
+    _radius:
+      _serializedValue: 1172526080
+    _offSet:
+      x:
+        _serializedValue: 0
+      y:
+        _serializedValue: 0
+      z:
+        _serializedValue: 0
+    invertOnRightSide: 1
+  - position: {fileID: 6833014233855189456}
+    hitState: 0
+    hide: 0
+    defaultVisibility: 1
+    bodyPart: 11
+    mappedPosition:
+      x:
+        _serializedValue: 0
+      y:
+        _serializedValue: 0
+      z:
+        _serializedValue: 0
+    localPosition:
+      x:
+        _serializedValue: 0
+      y:
+        _serializedValue: 0
+      z:
+        _serializedValue: 0
+    shape: 1
+    collisionType: 1
+    type: 0
+    _rect:
+      _x:
+        _serializedValue: -2705829376
+      _y:
+        _serializedValue: -7945689600
+      topRight:
+        x:
+          _serializedValue: 1116691456
+        y:
+          _serializedValue: -7945689600
+        z:
+          _serializedValue: 0
+      topLeft:
+        x:
+          _serializedValue: -2705829376
+        y:
+          _serializedValue: -7945689600
+        z:
+          _serializedValue: 0
+      bottomRight:
+        x:
+          _serializedValue: 1116691456
+        y:
+          _serializedValue: -2405181952
+        z:
+          _serializedValue: 0
+      bottomLeft:
+        x:
+          _serializedValue: -2705829376
+        y:
+          _serializedValue: -2405181952
+        z:
+          _serializedValue: 0
+      width:
+        _serializedValue: 3822520832
+      height:
+        _serializedValue: 5540507648
+      xMax:
+        _serializedValue: 1116691456
+      yMax:
+        _serializedValue: -2405181952
+    _radius:
+      _serializedValue: 2147483648
+    _offSet:
+      x:
+        _serializedValue: 0
+      y:
+        _serializedValue: 0
+      z:
+        _serializedValue: 0
+    invertOnRightSide: 1
+  - position: {fileID: 6833014233855189430}
+    hitState: 0
+    hide: 0
+    defaultVisibility: 1
+    bodyPart: 12
+    mappedPosition:
+      x:
+        _serializedValue: 0
+      y:
+        _serializedValue: 0
+      z:
+        _serializedValue: 0
+    localPosition:
+      x:
+        _serializedValue: 0
+      y:
+        _serializedValue: 0
+      z:
+        _serializedValue: 0
+    shape: 1
+    collisionType: 1
+    type: 0
+    _rect:
+      _x:
+        _serializedValue: -1159641216
+      _y:
+        _serializedValue: -7086695936
+      topRight:
+        x:
+          _serializedValue: 1675037312
+        y:
+          _serializedValue: -7086695936
+        z:
+          _serializedValue: 0
+      topLeft:
+        x:
+          _serializedValue: -1159641216
+        y:
+          _serializedValue: -7086695936
+        z:
+          _serializedValue: 0
+      bottomRight:
+        x:
+          _serializedValue: 1675037312
+        y:
+          _serializedValue: -901942784
+        z:
+          _serializedValue: 0
+      bottomLeft:
+        x:
+          _serializedValue: -1159641216
+        y:
+          _serializedValue: -901942784
+        z:
+          _serializedValue: 0
+      width:
+        _serializedValue: 2834678528
+      height:
+        _serializedValue: 6184753152
+      xMax:
+        _serializedValue: 1675037312
+      yMax:
+        _serializedValue: -901942784
+    _radius:
+      _serializedValue: 2147483648
+    _offSet:
+      x:
+        _serializedValue: 0
+      y:
+        _serializedValue: 0
+      z:
+        _serializedValue: 0
+    invertOnRightSide: 1
+  - position: {fileID: 6833014233855189428}
+    hitState: 0
+    hide: 0
+    defaultVisibility: 1
+    bodyPart: 13
+    mappedPosition:
+      x:
+        _serializedValue: 0
+      y:
+        _serializedValue: 0
+      z:
+        _serializedValue: 0
+    localPosition:
+      x:
+        _serializedValue: 0
+      y:
+        _serializedValue: 0
+      z:
+        _serializedValue: 0
+    shape: 1
+    collisionType: 1
+    type: 0
+    _rect:
+      _x:
+        _serializedValue: -1717986944
+      _y:
+        _serializedValue: -7129645568
+      topRight:
+        x:
+          _serializedValue: 1417339264
+        y:
+          _serializedValue: -7129645568
+        z:
+          _serializedValue: 0
+      topLeft:
+        x:
+          _serializedValue: -1717986944
+        y:
+          _serializedValue: -7129645568
+        z:
+          _serializedValue: 0
+      bottomRight:
+        x:
+          _serializedValue: 1417339264
+        y:
+          _serializedValue: -687194624
+        z:
+          _serializedValue: 0
+      bottomLeft:
+        x:
+          _serializedValue: -1717986944
+        y:
+          _serializedValue: -687194624
+        z:
+          _serializedValue: 0
+      width:
+        _serializedValue: 3135326208
+      height:
+        _serializedValue: 6442450944
+      xMax:
+        _serializedValue: 1417339264
+      yMax:
+        _serializedValue: -687194624
+    _radius:
+      _serializedValue: 2147483648
+    _offSet:
+      x:
+        _serializedValue: 0
+      y:
+        _serializedValue: 0
+      z:
+        _serializedValue: 0
+    invertOnRightSide: 1
+  - position: {fileID: 6833014233855189408}
+    hitState: 0
+    hide: 0
+    defaultVisibility: 1
+    bodyPart: 14
+    mappedPosition:
+      x:
+        _serializedValue: 0
+      y:
+        _serializedValue: 0
+      z:
+        _serializedValue: 0
+    localPosition:
+      x:
+        _serializedValue: 0
+      y:
+        _serializedValue: 0
+      z:
+        _serializedValue: 0
+    shape: 0
+    collisionType: 1
+    type: 0
+    _rect:
+      _x:
+        _serializedValue: 0
+      _y:
+        _serializedValue: 0
+      topRight:
+        x:
+          _serializedValue: 8589934592
+        y:
+          _serializedValue: 0
+        z:
+          _serializedValue: 0
+      topLeft:
+        x:
+          _serializedValue: 0
+        y:
+          _serializedValue: 0
+        z:
+          _serializedValue: 0
+      bottomRight:
+        x:
+          _serializedValue: 8589934592
+        y:
+          _serializedValue: 8589934592
+        z:
+          _serializedValue: 0
+      bottomLeft:
+        x:
+          _serializedValue: 0
+        y:
+          _serializedValue: 8589934592
+        z:
+          _serializedValue: 0
+      width:
+        _serializedValue: 8589934592
+      height:
+        _serializedValue: 8589934592
+      xMax:
+        _serializedValue: 8589934592
+      yMax:
+        _serializedValue: 8589934592
+    _radius:
+      _serializedValue: 2388001792
+    _offSet:
+      x:
+        _serializedValue: 1374389504
+      y:
+        _serializedValue: -1460288896
+      z:
+        _serializedValue: 0
+    invertOnRightSide: 1
+  - position: {fileID: 6833014233855189414}
+    hitState: 0
+    hide: 0
+    defaultVisibility: 1
+    bodyPart: 15
+    mappedPosition:
+      x:
+        _serializedValue: 0
+      y:
+        _serializedValue: 0
+      z:
+        _serializedValue: 0
+    localPosition:
+      x:
+        _serializedValue: 0
+      y:
+        _serializedValue: 0
+      z:
+        _serializedValue: 0
+    shape: 0
+    collisionType: 1
+    type: 0
+    _rect:
+      _x:
+        _serializedValue: 0
+      _y:
+        _serializedValue: 0
+      topRight:
+        x:
+          _serializedValue: 8589934592
+        y:
+          _serializedValue: 0
+        z:
+          _serializedValue: 0
+      topLeft:
+        x:
+          _serializedValue: 0
+        y:
+          _serializedValue: 0
+        z:
+          _serializedValue: 0
+      bottomRight:
+        x:
+          _serializedValue: 8589934592
+        y:
+          _serializedValue: 8589934592
+        z:
+          _serializedValue: 0
+      bottomLeft:
+        x:
+          _serializedValue: 0
+        y:
+          _serializedValue: 8589934592
+        z:
+          _serializedValue: 0
+      width:
+        _serializedValue: 8589934592
+      height:
+        _serializedValue: 8589934592
+      xMax:
+        _serializedValue: 8589934592
+      yMax:
+        _serializedValue: 8589934592
+    _radius:
+      _serializedValue: 2388001792
+    _offSet:
+      x:
+        _serializedValue: 1374389504
+      y:
+        _serializedValue: -1331439872
+      z:
+        _serializedValue: 0
+    invertOnRightSide: 1
+  activeHurtBoxes: []
+  blockableArea:
+    blockableActiveFrames: 0
+    blockableAreaType: 0
+    activeFramesBegin: 0
+    activeFramesEnds: 0
+    frontDistance:
+      _serializedValue: 42949672960
+    backDistance:
+      _serializedValue: 0
+    bodyPart: 0
+    hitBoxDefinitionIndex: 0
+    shape: 0
+    rect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 4
+      height: 4
+    _rect:
+      _x:
+        _serializedValue: 0
+      _y:
+        _serializedValue: 0
+      topRight:
+        x:
+          _serializedValue: 0
+        y:
+          _serializedValue: 0
+        z:
+          _serializedValue: 0
+      topLeft:
+        x:
+          _serializedValue: 0
+        y:
+          _serializedValue: 0
+        z:
+          _serializedValue: 0
+      bottomRight:
+        x:
+          _serializedValue: 0
+        y:
+          _serializedValue: 0
+        z:
+          _serializedValue: 0
+      bottomLeft:
+        x:
+          _serializedValue: 0
+        y:
+          _serializedValue: 0
+        z:
+          _serializedValue: 0
+      width:
+        _serializedValue: 0
+      height:
+        _serializedValue: 0
+      xMax:
+        _serializedValue: 0
+      yMax:
+        _serializedValue: 0
+    followXBounds: 0
+    followYBounds: 0
+    _radius:
+      _serializedValue: 2147483648
+    _offSet:
+      x:
+        _serializedValue: 0
+      y:
+        _serializedValue: 0
+      z:
+        _serializedValue: 0
+    invertOffSetRightSide: 1
+    cuboidMin:
+      x:
+        _serializedValue: 0
+      y:
+        _serializedValue: 0
+      z:
+        _serializedValue: 0
+    cuboidMax:
+      x:
+        _serializedValue: 0
+      y:
+        _serializedValue: 0
+      z:
+        _serializedValue: 0
+    position:
+      x:
+        _serializedValue: 0
+      y:
+        _serializedValue: 0
+      z:
+        _serializedValue: 0
+    prevPosition:
+      x:
+        _serializedValue: 0
+      y:
+        _serializedValue: 0
+      z:
+        _serializedValue: 0
+  hitConfirmType: 0
+  collisionBoxSize:
+    _serializedValue: 8589934592
+  inverted: 0
+  bakeSpeed: 0
+  deltaPosition:
+    x:
+      _serializedValue: 0
+    y:
+      _serializedValue: 0
+    z:
+      _serializedValue: 0
+  animationMaps: []
+  controlsScript: {fileID: 0}
+  previewInvertRotation: 0
+  previewMirror: 0
+  autoHitBoxes: []
+  rectangleHitBoxLocationTest: 0
+  rectTexture: {fileID: 0}
+  moveSetScript: {fileID: 0}
+  previewAllBoxes: 1
+  customHitBoxes: {fileID: 0}
